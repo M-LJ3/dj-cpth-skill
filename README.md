@@ -24,6 +24,8 @@ dj-cpth-skill/
         ├── combinational-logic.md
         ├── design-your-own.md
         ├── keyboard-ide-fpga.md
+        ├── wiring-tables.md
+        ├── operating-guide.md
         └── appendix-chips.md
 ```
 
